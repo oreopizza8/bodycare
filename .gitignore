@@ -1,0 +1,23 @@
+# ---- Frontend ----
+frontend/node_modules
+frontend/dist
+frontend/.vite
+frontend/dev-dist
+
+# ---- Backend (Gradle) ----
+backend/build
+backend/.gradle
+backend/out
+backend/bin
+backend/HELP.md
+
+# ---- IDE / OS ----
+.idea
+.vscode
+*.iml
+.DS_Store
+Thumbs.db
+
+# ---- Logs / temp ----
+*.log
+*.tmp
